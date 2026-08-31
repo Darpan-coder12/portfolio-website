@@ -1,0 +1,8 @@
+{
+  "name": "v1.0_Remix Darpan Kotagire — Portfolio",
+  "description": "Personal portfolio of Darpan Kotagire — Strategy, Product, Business, and Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
